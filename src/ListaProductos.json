@@ -1,0 +1,46 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Manzana",
+            "precio": 0.5,
+            "cantidad": 100
+        },
+        {
+            "id": 2,
+            "nombre": "Papaya",
+            "precio": 0.75,
+            "cantidad": 50
+        },
+        {
+            "id": 3,
+            "nombre": "Pera",
+            "precio": 0.6,
+            "cantidad": 80
+        },
+        {
+            "id": 4,
+            "nombre": "Naranja",
+            "precio": 0.4,
+            "cantidad": 120
+        },
+        {
+            "id": 5,
+            "nombre": "Platano",
+            "precio": 0.3,
+            "cantidad": 150
+        },
+        {
+            "id": 6,
+            "nombre": "Uva",
+            "precio": 1.0,
+            "cantidad": 60
+        },
+        {
+            "id": 8,
+            "nombre": "Tomate",
+            "precio": 2.5,
+            "cantidad": 50
+        }
+    ]
+}
